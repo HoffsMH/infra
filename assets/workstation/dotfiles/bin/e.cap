@@ -5,8 +5,7 @@ capfile=$HOME/personal/00-capture/cap.md
 
 cat $capfile | hsplit $capdir
 
-fd . $capdir | tfilter $@ | hcat > $capfile
+fd . $capdir | tfilter $@ | sort -h | hcat > $capfile
 
-echo -e "## cap.md\n" >> $capfile
 
-nvim $capfile
+e.c $capfile
