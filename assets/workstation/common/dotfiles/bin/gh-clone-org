@@ -4,7 +4,7 @@
 # Usage: gh-clone-org <org> <dest-dir>
 #
 # Examples:
-#   gh-clone-org some-org ~/code/app
+#   gh-clone-org some-org ~/code/some-org
 #   gh-clone-org some-org .
 #
 # Idempotent: repos already cloned at <dest-dir>/<repo-name> are skipped.
